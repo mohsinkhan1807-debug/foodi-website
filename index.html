@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+     <head>
+        <meta charset="UTF-8">
+       <meta name="viewport"content="width=device-width,initial-scale=1.0">
+<title>Foodi's Restaurant | Fresh & Tasty Food</title>
+<meta name="description" content="Foodi's Restaurant serves fresh, tasty and healthy food. Order delicious pizza, burgers, pasta, desserts and more.">
+<meta name="keywords" content="Restaurant, Food, Pizza, Burger, Pasta, Dessert, Pune, Healthy Food">
+<meta name="author" content="Foodi's Restaurant">
+
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet"href="style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+   <body>
+<div id="cart-sidebar">
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <span id="close-modal">✖</span>
+        <h2>Checkout</h2>
+
+        <input type="text" id="customer-name" placeholder="Your Name">
+        <input type="text" id="customer-address" placeholder="Delivery Address">
+        <input type="tel" id="customer-phone" placeholder="Phone Number">
+        <div class="payment-box">
+
+<h3>Payment Method</h3>
+
+<label>
+<input type="radio" name="payment" value="COD" checked>
+💵 Cash on Delivery
+</label>
+
+<label>
+<input type="radio" name="payment" value="UPI">
+📱 UPI Payment
+</label>
+
+<label>
+<input type="radio" name="payment" value="Card">
+💳 Card Payment
+</label>
+
+</div>
+
+
+<div class="coupon-box">
+    <input type="text" id="coupon" placeholder="Enter Coupon Code">
+    <button id="apply-coupon">Apply</button>
+</div>
+
+<p id="discount-text">Discount : ₹0</p>
+<button id="place-order">Place Order</button>
+
+    
+    </div>
+</div>
+
+  <span id="close-cart">✖</span>
+  <h2>🛒 Your Cart</h2>
+
+    <div id="cart-items">
+        <p>No items added.</p>
+    </div>
+
+    <h3>Total: ₹<span id="total-price">0</span></h3>
+
+    <button id="checkout-btn">Checkout</button>
+</div>
+ 
+<div id="progressBar"></div>
+
+    <div id="preloader">
+    <div class="loader">
+        🍽️ Foodi's Restaurant
+    </div>
+</div>
+        
+<nav>
+   <h2>Foodi's Restaurant</h2>
+   
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#Menu">Menu</a></li>
+    <li><a href="#About">About</a></li>
+    <li><a href="#Contact">Contact</a></li>
+     <button id="theme-toggle">🌙</button>
+
+</ul>
+    <div class="nav-right">
+    <input type="text"id="search"placeholder="🔍Search Food">
+    <a href="#" id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</a>
+   
+</div>
+  
+</nav>
+<div id="notification"></div>
+<section class="hero"data-aos="fade-up">
+    <h1>Delicious Food</h1>
+
+    <p>Fresh, Tasty & Healthy Food</p>
+</section>
+
+
+<section id="Menu"data-aos="fade-down">
+            <h2>Menu</h2>
+            <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="Pizza">Pizza</button>
+    <button class="filter-btn" data-filter="Burger">Burger</button>
+    <button class="filter-btn" data-filter="Salad">Salad</button>
+    <button class="filter-btn" data-filter="Pasta">Pasta</button>
+    <button class="filter-btn" data-filter="Drinks">Drinks</button>
+    <button class="filter-btn" data-filter="Dessert">Dessert</button>
+</div>
+          <div class="menu-container">
+            <div class="menu-card"data-category="Pizza"data-aos="zoom-in"data-aos-delay="100">
+            <span class="favorite"data-name="Pizza">🤍</span>
+            <img src="pizza.jpg"alt="Pizza">
+            <h3>Pizza</h3>
+            <p>&#8377 299</p>
+            <button class="order-btn"data-name="Pizza"data-price="299">Order Now</button>
+            </div> 
+
+           <div class="menu-card"data-category="Burger"data-aos="zoom-in"data-aos-delay="200">
+            <span class="favorite"data-name="Burger">🤍</span>
+            <img src="burger.jpg"alt="Burger">
+            <h3>Burger</h3>
+            <p>&#8377 199</p>
+            <button class="order-btn"data-name="Burger"data-price="199">Order Now</button>
+            </div>
+         
+            <div class="menu-card"data-category="Salad"data-aos="zoom-in"data-aos-delay="300">
+            <span class="favorite"data-name="Salad">🤍</span>   
+            <img src="salad.jpg"alt="Salad">
+            <h3>Salad</h3>
+            <p>&#8377 99</p>
+            <button class="order-btn"data-name="Salad"data-price="99">Order Now</button>
+            </div>
+
+            <div class="menu-card"data-category="Pasta"data-aos="zoom-in"data-aos-delay="400">
+            <span class="favorite"data-name="Pasta">🤍</span>   
+            <img src="pasta.jpg"alt="Pasta">
+            <h3>Pasta</h3>
+            <p>&#8377 199</p>
+            <button class="order-btn"data-name="Pasta"data-price="199">Order Now</button>
+            </div>
+
+            <div class="menu-card"data-category="Drinks"data-aos="zoom-in"data-aos-delay="500">
+            <span class="favorite"data-name="Drinks">🤍</span>    
+            <img src="drinks.jpg"alt="Drinks">
+            <h3>Drinks</h3>
+            <p>&#8377 249</p>
+            <button class="order-btn"data-name="Drinks"data-price="249">Order Now</button>
+            </div>
+           
+            <div class="menu-card"data-category="Dessert"data-aos="zoom-in"data-aos-delay="600">
+            <span class="favorite"data-name="Dessert">🤍</span>    
+            <img src="dessert.jpg"alt="Dessert">
+            <h3>Dessert</h3>
+            <p>&#8377 399</p>
+            <button class="order-btn"data-name="Dessert"data-price="399">Order Now</button>
+            </div>
+            </div>
+             <p id="message"></p>
+            </section>
+<section id="About"data-aos="fade-right">
+            <h2>About Us</h2>
+            <P>Foodi's Restaurant offers fresh, tasty and healthy food with great quality 
+and excellent service. Enjoy delicious meals made with love.</p>
+            <img src="about.png"data-aos="fade-left"> 
+</section>
+
+<section id="Contact" data-aos="fade-left">
+            <h2>Contact Us</h2>
+            <div class="contact-box">
+            <p>
+            <a href="mailto:foodiresto1551@gmail.com">📧foodiresto1551@gmail.com</a>
+            </p>
+            <p>
+            <a href="tel:8556955123">📞8556955123</a>
+            </p>
+            <p>📌 Address: Pune, Maharashtra</p>
+            <p>⏰ Opening Hours: 10:00 AM - 11:00 PM</p>
+
+            </div>
+           
+           <div class="message"data-aos="fade-up">
+            <h2>Message Us</h2>
+            <input type="text" id="name"placeholder="Your Name">
+            <input type="email" id="email"placeholder="Your Email">
+            <textarea placeholder="Your Massage"></textarea>
+            <button onclick="sendWhatsApp()">Send</button>
+           </div>
+
+          <div class="follow"data-aos="zoom-in">
+           <h2>Follow Us</h2>
+            <a href="#">Git Hub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Instagram</a>
+            </div>
+        </section>
+
+<section id="reviews" data-aos="fade-up">
+    <h2>Customer Reviews</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <img src="customer1.jpg" alt="Customer">
+            <h3>Rahul Sharma</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Amazing pizza and very fast delivery. Highly recommended!"</p>
+        </div>
+
+        <div class="review-card">
+            <img src="customer2.jpg" alt="Customer">
+            <h3>Ayesha Khan</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Fresh food, excellent taste and friendly staff."</p>
+        </div>
+
+        <div class="review-card">
+            <img src="customer3.jpg" alt="Customer">
+            <h3>Amit Verma</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Best restaurant in Pune. Will order again!"</p>
+        </div>
+
+    </div>
+</section>
+
+       <footer data-aos="fade-up">&copy; Foodi's Restaurant | All Rights Reserved</footer>
+       <script src="script.js"></script>
+
+       <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+    duration: 1000,
+    once: true
+});
+
+</script>
+
+<button id="topBtn">⬆</button>
+
+</body>
+</html>
+
+
+      
